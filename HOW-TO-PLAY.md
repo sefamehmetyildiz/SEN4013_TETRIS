@@ -1,12 +1,32 @@
-# How to Play Tetris
+# 🎮 How to Play Tetris
 
-## 🎮 Game Objective
-Arrange falling Tetromino pieces (geometric shapes) to fill complete horizontal lines. When a line is completely filled, it disappears and you score points. The game ends when pieces reach the top of the playing field.
+> **Quick Start**: [Play Online Now!](https://az9713.github.io/tetris) — No installation required!
 
-## 🎯 Getting Started
-1. **Load the Game**: Open `tetris-standalone.html` in your web browser
-2. **Start Playing**: Click the "Start Game" button in the center of the screen
-3. **Game Area**: The main playing field is a 10×20 grid where pieces fall from the top
+## 🎯 Game Objective
+Arrange falling **Tetromino pieces** (geometric shapes made of 4 blocks) to fill complete horizontal lines. When a line is completely filled, it disappears and you score points. The game ends when pieces reach the top of the playing field.
+
+**Your Mission**: Stack pieces efficiently, clear lines strategically, and survive as long as possible while the game speeds up!
+
+## 🚀 Getting Started
+
+### Option 1: Play Online (Easiest)
+🌐 **[Click here to play instantly](https://az9713.github.io/tetris)** — Works on any device!
+
+### Option 2: Play Offline
+1. **Download**: Save `game.html` from the repository
+2. **Open**: Double-click the file to open in your browser
+3. **Play**: Works completely offline, no internet needed!
+
+### Option 3: Development Version
+1. **Clone**: `git clone https://github.com/az9713/tetris.git`
+2. **Serve**: Run `npm run dev` or `python -m http.server 8000`
+3. **Play**: Visit `http://localhost:8000`
+
+### Starting Your First Game
+1. **Click "Start Game"** in the center of the screen
+2. **Watch the pieces fall** from the top of the 10×20 grid
+3. **Use keyboard controls** to move and rotate pieces
+4. **Fill complete lines** to clear them and score points!
 
 ## ⌨️ Controls
 
@@ -22,50 +42,33 @@ Arrange falling Tetromino pieces (geometric shapes) to fill complete horizontal 
 - **Enter**: Start new game (from menu or game over screen)
 - **Escape**: Pause game
 
-## 🧩 Tetromino Pieces
-There are 7 different piece types, each with a unique shape and color:
+## 🧩 The Seven Tetromino Pieces
 
-### The Seven Tetrominos:
-1. **I-piece (Cyan)** - Straight line, 4 blocks
-   ```
-   ████
-   ```
+Each piece has a unique shape, color, and strategic value:
 
-2. **O-piece (Yellow)** - Square, 4 blocks
-   ```
-   ██
-   ██
-   ```
+<div align="center">
 
-3. **T-piece (Purple)** - T-shape, 4 blocks
-   ```
-    █
-   ███
-   ```
+| Piece | Shape | Color | Strategy Tip |
+|-------|-------|-------|-------------|
+| **I-piece** | ████ | 📘 Cyan | Save for Tetris clears! |
+| **O-piece** | ██<br>██ | 🟡 Yellow | Great for filling gaps |
+| **T-piece** |  █<br>███ | 🟣 Purple | Most versatile piece |
+| **S-piece** |  ██<br>██ | 🟢 Green | Stack in S-patterns |
+| **Z-piece** | ██<br> ██ | 🔴 Red | Mirror of S-piece |
+| **J-piece** | █<br>███ | 🔵 Blue | Good for left corners |
+| **L-piece** |   █<br>███ | 🟠 Orange | Good for right corners |
 
-4. **S-piece (Green)** - S-shape, 4 blocks
-   ```
-    ██
-   ██
-   ```
+</div>
 
-5. **Z-piece (Red)** - Z-shape, 4 blocks
-   ```
-   ██
-    ██
-   ```
+### Piece Rotation System
+- Each piece can be rotated in **4 orientations** (except O-piece which looks the same)
+- Rotation follows **authentic Tetris mechanics** with wall kicks
+- **Wall kicks** allow pieces to "slide" into position when rotating near walls
 
-6. **J-piece (Blue)** - J-shape, 4 blocks
-   ```
-   █
-   ███
-   ```
-
-7. **L-piece (Orange)** - L-shape, 4 blocks
-   ```
-     █
-   ███
-   ```
+### Next Piece Preview
+- The **Next** panel shows which piece is coming next
+- Use this to **plan ahead** and optimize your stacking strategy
+- Advanced players can plan **2-3 moves ahead** using this information
 
 ## 🎯 Gameplay Mechanics
 
