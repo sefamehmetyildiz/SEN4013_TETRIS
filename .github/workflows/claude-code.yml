@@ -1,0 +1,61 @@
+name: Claude Code Integration
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+      
+    - name: Setup Node.js
+      uses: actions/setup-node@v3
+      with:
+        node-version: '18'
+        cache: 'npm'
+        
+    - name: Install dependencies
+      run: npm install
+      
+    - name: Run linter
+      run: npm run lint
+      
+    - name: Run tests
+      run: npm run test
+      
+    - name: Build project
+      run: npm run build
+
+  claude-code:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+      
+    - name: Claude Code Assistant
+      uses: anthropics/claude-code-action@v1
+      with:
+        github-token: ${{ secrets.GITHUB_TOKEN }}
+        claude-api-key: ${{ secrets.CLAUDE_API_KEY }}
+        auto-review: true
+        auto-suggestions: true
+        
+    - name: Comment on PR
+      if: always()
+      uses: actions/github-script@v6
+      with:
+        script: |
+          github.rest.issues.createComment({
+            issue_number: context.issue.number,
+            owner: context.repo.owner,
+            repo: context.repo.repo,
+            body: '🤖 Claude Code has reviewed this PR. Check the Claude Code tab for suggestions and improvements!'
+          })

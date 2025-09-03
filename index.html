@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris Game</title>
+    <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="game-info">
+            <div id="next-piece">
+                <h3>Next</h3>
+                <canvas id="next-canvas" width="120" height="120"></canvas>
+            </div>
+            <div id="score-info">
+                <div class="info-item">
+                    <span class="label">Score:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Level:</span>
+                    <span id="level">1</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Lines:</span>
+                    <span id="lines">0</span>
+                </div>
+            </div>
+            <div id="controls">
+                <h3>Controls</h3>
+                <div class="control-item">←→ Move</div>
+                <div class="control-item">↑ Rotate</div>
+                <div class="control-item">↓ Soft Drop</div>
+                <div class="control-item">Space Hard Drop</div>
+                <div class="control-item">P Pause</div>
+            </div>
+        </div>
+        
+        <div id="game-area">
+            <canvas id="game-canvas" width="400" height="800"></canvas>
+            <div id="game-overlay" class="hidden">
+                <div id="menu-screen" class="screen">
+                    <h1>TETRIS</h1>
+                    <button id="start-button">Start Game</button>
+                    <div id="high-score">High Score: <span id="high-score-value">0</span></div>
+                </div>
+                <div id="pause-screen" class="screen hidden">
+                    <h2>PAUSED</h2>
+                    <p>Press P to resume</p>
+                </div>
+                <div id="game-over-screen" class="screen hidden">
+                    <h2>GAME OVER</h2>
+                    <p>Final Score: <span id="final-score">0</span></p>
+                    <button id="restart-button">Play Again</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
