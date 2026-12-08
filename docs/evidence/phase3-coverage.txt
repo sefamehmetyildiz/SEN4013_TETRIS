@@ -1,0 +1,95 @@
+FAIL tests/vv/game.vv.test.js
+  ● V&V — Game state machine and integration › TC-20 automatic gravity moves the piece but does not give soft-drop points
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 0
+    Received: 1
+
+    [0m [90m 127 |[39m     [90m// Assert[39m
+     [90m 128 |[39m     expect(game[33m.[39mcurrentPiece[33m.[39my)[33m.[39mtoBe(y0 [33m+[39m [35m1[39m)[33m;[39m       [90m// gravity works[39m
+    [31m[1m>[22m[39m[90m 129 |[39m     expect(game[33m.[39mscoreManager[33m.[39mgetScore())[33m.[39mtoBe([35m0[39m)[33m;[39m   [90m// A-06: gravity is not a soft drop[39m
+     [90m     |[39m                                          [31m[1m^[22m[39m
+     [90m 130 |[39m   })[33m;[39m
+     [90m 131 |[39m })[33m;[39m
+     [90m 132 |[39m[0m
+
+      at Object.toBe (tests/vv/game.vv.test.js:129:42)
+
+FAIL tests/vv/board.vv.test.js
+  ● V&V — Board and collision › TC-06 a rotated (vertical I) piece reaches both walls and keeps 4 blocks when it lands
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 3
+    + Received  + 3
+
+      Object {
+    -   "blocksOnBoard": 4,
+    -   "leftmostColumn": 0,
+    -   "rightmostColumn": 9,
+    +   "blocksOnBoard": 2,
+    +   "leftmostColumn": 2,
+    +   "rightmostColumn": 8,
+      }
+
+    [0m [90m 120 |[39m     [90m// Assert[39m
+     [90m 121 |[39m     expect({ leftmostColumn[33m,[39m rightmostColumn[33m,[39m blocksOnBoard })
+    [31m[1m>[22m[39m[90m 122 |[39m       [33m.[39mtoEqual({ leftmostColumn[33m:[39m [35m0[39m[33m,[39m rightmostColumn[33m:[39m [35m9[39m[33m,[39m blocksOnBoard[33m:[39m [35m4[39m })[33m;[39m
+     [90m     |[39m        [31m[1m^[22m[39m
+     [90m 123 |[39m   })[33m;[39m
+     [90m 124 |[39m })[33m;[39m
+     [90m 125 |[39m[0m
+
+      at Object.toEqual (tests/vv/board.vv.test.js:122:8)
+
+FAIL tests/vv/score.vv.test.js
+  ● V&V — Scoring › TC-15 a corrupted stored high score does not block new records
+
+    expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 2
+    + Received  + 2
+
+      Object {
+    -   "highScore": 1200,
+    -   "stored": "1200",
+    +   "highScore": NaN,
+    +   "stored": "abc",
+      }
+
+    [0m [90m 119 |[39m     [90m// Assert[39m
+     [90m 120 |[39m     expect({ highScore[33m:[39m sm[33m.[39mgetHighScore()[33m,[39m stored[33m:[39m localStorage[33m.[39mgetItem([33mHIGH_SCORE_KEY[39m) })
+    [31m[1m>[22m[39m[90m 121 |[39m       [33m.[39mtoEqual({ highScore[33m:[39m [35m1200[39m[33m,[39m stored[33m:[39m [32m'1200'[39m })[33m;[39m
+     [90m     |[39m        [31m[1m^[22m[39m
+     [90m 122 |[39m   })[33m;[39m
+     [90m 123 |[39m })[33m;[39m
+     [90m 124 |[39m[0m
+
+      at Object.toEqual (tests/vv/score.vv.test.js:121:8)
+
+PASS tests/vv/tetromino.vv.test.js
+PASS tests/Board.test.js
+PASS tests/Tetromino.test.js
+----------------------|---------|----------|---------|---------|-------------------------------
+File                  | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s             
+----------------------|---------|----------|---------|---------|-------------------------------
+All files             |    41.3 |    41.17 |   49.12 |   41.08 |                               
+ classes              |   40.38 |    41.17 |   49.12 |   40.07 |                               
+  Board.js            |     100 |      100 |     100 |     100 |                               
+  Game.js             |   77.35 |    72.22 |      85 |   78.35 | 87-88,114-125,147-148,177-213 
+  InputHandler.js     |       0 |        0 |       0 |       0 | 3-117                         
+  Renderer.js         |       0 |        0 |       0 |       0 | 5-204                         
+  ScoreManager.js     |     100 |      100 |     100 |     100 |                               
+  SoundManager.js     |       0 |        0 |       0 |       0 | 3-227                         
+  Tetromino.js        |     100 |    66.66 |     100 |     100 | 15                            
+  TetrominoFactory.js |   53.33 |    14.28 |   71.42 |   55.55 | 24,39-56                      
+ constants            |     100 |      100 |     100 |     100 |                               
+  gameConstants.js    |     100 |      100 |     100 |     100 |                               
+----------------------|---------|----------|---------|---------|-------------------------------
+
+Test Suites: 3 failed, 3 passed, 6 total
+Tests:       3 failed, 35 passed, 38 total
+Snapshots:   0 total
+Time:        3.026 s
+Ran all test suites.

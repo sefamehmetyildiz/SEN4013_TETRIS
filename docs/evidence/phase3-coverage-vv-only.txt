@@ -1,0 +1,10 @@
+All files             |    41.3 |    41.17 |   49.12 |   41.08 |                               
+  Board.js            |     100 |      100 |     100 |     100 |                               
+  Game.js             |   77.35 |    72.22 |      85 |   78.35 | 87-88,114-125,147-148,177-213 
+  InputHandler.js     |       0 |        0 |       0 |       0 | 3-117                         
+  Renderer.js         |       0 |        0 |       0 |       0 | 5-204                         
+  ScoreManager.js     |     100 |      100 |     100 |     100 |                               
+  SoundManager.js     |       0 |        0 |       0 |       0 | 3-227                         
+  Tetromino.js        |     100 |    66.66 |     100 |     100 | 15                            
+  TetrominoFactory.js |   53.33 |    14.28 |   71.42 |   55.55 | 24,39-56                      
+  gameConstants.js    |     100 |      100 |     100 |     100 |                               

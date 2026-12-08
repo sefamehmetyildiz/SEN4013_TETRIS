@@ -1,0 +1,40 @@
+PASS tests/Tetromino.test.js
+  Tetromino
+    constructor
+      √ should create tetromino with correct type (8 ms)
+    getCurrentShape
+      √ should return correct shape for I piece (1 ms)
+      √ should return correct shape for O piece (1 ms)
+    rotate
+      √ should rotate piece clockwise
+      √ should wrap rotation after 4 turns
+    move
+      √ should move piece by given offset
+    clone
+      √ should create identical copy
+    getBounds
+      √ should return correct bounds for I piece (1 ms)
+      √ should return correct bounds for O piece
+
+PASS tests/Board.test.js
+  Board
+    constructor
+      √ should create empty grid (8 ms)
+    isValidPosition
+      √ should return true for valid position (1 ms)
+      √ should return false for position out of bounds
+      √ should return false for occupied position
+    clearLines
+      √ should clear full lines (1 ms)
+      √ should not clear partial lines
+      √ should clear multiple lines
+    placeTetromino
+      √ should place tetromino on board
+    reset
+      √ should reset board to empty state
+
+Test Suites: 2 passed, 2 total
+Tests:       18 passed, 18 total
+Snapshots:   0 total
+Time:        2.27 s
+Ran all test suites.

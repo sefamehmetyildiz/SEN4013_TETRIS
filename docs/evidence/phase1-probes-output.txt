@@ -1,0 +1,82 @@
+  console.log
+    P1 score before=0 after gravity tick=1
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:23:13)
+
+  console.log
+    P2a localStorage is jest mock? false, ctor=[object Storage]
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:27:13)
+
+  console.log
+    P2 highScore=NaN stored=abc
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:31:13)
+
+  console.log
+    P3 games whose first 7 pieces are not all distinct: 850/1000
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:44:13)
+
+  console.log
+    P4 moveLeft calls after destroy=1
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:52:13)
+
+  console.log
+    P5a value leaked from previous test: abc
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:57:13)
+
+  console.log
+    P5 isNewHighScore before save=true after save=false
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:63:13)
+
+  console.log
+    P6 peek(3) mispredictions: 199/200
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:75:13)
+
+  console.log
+    P8 vertical I reachable columns: leftmost=2 rightmost=8 (board columns 0..9)
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:90:13)
+
+  console.log
+    P8b vertical I overlapping a block: isValidPosition(default)=true, (explicit rotation)=false
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:100:13)
+
+  console.log
+    P8c blocks on board after hard-dropping a vertical I (expected 4): 2
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:109:13)
+
+  console.log
+    P9 games=300 rotations=46410 failedRotations=0 wallKickLookups=0 piecesWithNegativeY=0
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:130:13)
+
+  console.log
+    P7 moveLeft in MENU=false, while PAUSED=false, start() while PAUSED -> state=paused
+
+      at Object.log (docs/evidence/phase1-probes.probe.js:140:13)
+
+PASS docs/evidence/phase1-probes.probe.js
+  Phase 1 probes
+    √ P1: automatic gravity (update) awards soft-drop points (14 ms)
+    √ P2: corrupted stored high score (2 ms)
+    √ P3: 7-bag property over the first 7 pieces of a new game (30 ms)
+    √ P4: InputHandler.destroy() removes keyboard listeners (2 ms)
+    √ P5: isNewHighScore after saveHighScore (1 ms)
+    √ P6: peek() across bag boundary vs actual getNext() (5 ms)
+    √ P8: collision check for a ROTATED piece (vertical I) (2 ms)
+    √ P9: are wall kicks / lock-out ever reached in random play? (58 ms)
+    √ P7: state guards (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       9 passed, 9 total
+Snapshots:   0 total
+Time:        1.364 s
+Ran all test suites.

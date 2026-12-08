@@ -1,0 +1,269 @@
+
+C:\Users\ysefa\Desktop\SEN4013\SEN4013_TETRIS\src\classes\Board.js
+   1:37  error  'COLORS' is defined but never used             no-unused-vars
+   9:52  error  Trailing spaces not allowed                    no-trailing-spaces
+  16:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  22:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  23:49  error  Trailing spaces not allowed                    no-trailing-spaces
+  24:38  error  Trailing spaces not allowed                    no-trailing-spaces
+  36:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  42:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  43:54  error  Trailing spaces not allowed                    no-trailing-spaces
+  55:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  63:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  67:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  87:2   error  Newline required at end of file but not found  eol-last
+
+C:\Users\ysefa\Desktop\SEN4013\SEN4013_TETRIS\src\classes\Game.js
+   12:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   17:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   27:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   32:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   36:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   82:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   94:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   99:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  106:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  109:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  113:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  116:56  error  Trailing spaces not allowed                    no-trailing-spaces
+  117:1   error  Expected indentation of 8 spaces but found 10  indent
+  123:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  130:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  133:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  139:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  145:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  150:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  152:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  158:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  165:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  195:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  211:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  228:2   error  Newline required at end of file but not found  eol-last
+
+C:\Users\ysefa\Desktop\SEN4013\SEN4013_TETRIS\src\classes\InputHandler.js
+    8:1  error  Trailing spaces not allowed                     no-trailing-spaces
+   15:1  error  Trailing spaces not allowed                     no-trailing-spaces
+   25:1  error  Trailing spaces not allowed                     no-trailing-spaces
+   27:1  error  Trailing spaces not allowed                     no-trailing-spaces
+   30:1  error  Trailing spaces not allowed                     no-trailing-spaces
+   36:1  error  Trailing spaces not allowed                     no-trailing-spaces
+   42:1  error  Trailing spaces not allowed                     no-trailing-spaces
+   44:1  error  Trailing spaces not allowed                     no-trailing-spaces
+   50:1  error  Trailing spaces not allowed                     no-trailing-spaces
+   56:1  error  Expected indentation of 4 spaces but found 6    indent
+   57:1  error  Expected indentation of 6 spaces but found 8    indent
+   58:1  error  Expected indentation of 6 spaces but found 8    indent
+   59:1  error  Expected indentation of 4 spaces but found 6    indent
+   60:1  error  Expected indentation of 6 spaces but found 8    indent
+   61:1  error  Expected indentation of 6 spaces but found 8    indent
+   62:1  error  Expected indentation of 4 spaces but found 6    indent
+   63:1  error  Expected indentation of 6 spaces but found 8    indent
+   64:1  error  Expected indentation of 6 spaces but found 8    indent
+   65:1  error  Expected indentation of 4 spaces but found 6    indent
+   66:1  error  Expected indentation of 6 spaces but found 8    indent
+   67:1  error  Expected indentation of 6 spaces but found 8    indent
+   68:1  error  Expected indentation of 4 spaces but found 6    indent
+   69:1  error  Expected indentation of 6 spaces but found 8    indent
+   70:1  error  Expected indentation of 6 spaces but found 8    indent
+   71:1  error  Expected indentation of 4 spaces but found 6    indent
+   72:1  error  Expected indentation of 4 spaces but found 6    indent
+   73:1  error  Expected indentation of 6 spaces but found 8    indent
+   74:1  error  Expected indentation of 6 spaces but found 8    indent
+   75:1  error  Expected indentation of 4 spaces but found 6    indent
+   76:1  error  Expected indentation of 6 spaces but found 8    indent
+   77:1  error  Expected indentation of 8 spaces but found 10   indent
+   78:1  error  Expected indentation of 10 spaces but found 12  indent
+   79:1  error  Expected indentation of 8 spaces but found 10   indent
+   80:1  error  Expected indentation of 10 spaces but found 12  indent
+   81:1  error  Expected indentation of 8 spaces but found 10   indent
+   82:1  error  Expected indentation of 6 spaces but found 8    indent
+   83:1  error  Expected indentation of 6 spaces but found 8    indent
+   84:1  error  Expected indentation of 4 spaces but found 6    indent
+   85:1  error  Expected indentation of 6 spaces but found 8    indent
+   86:1  error  Expected indentation of 8 spaces but found 10   indent
+   87:1  error  Expected indentation of 6 spaces but found 8    indent
+   88:1  error  Expected indentation of 6 spaces but found 8    indent
+  110:1  error  Trailing spaces not allowed                     no-trailing-spaces
+  115:1  error  Trailing spaces not allowed                     no-trailing-spaces
+  119:2  error  Newline required at end of file but not found   eol-last
+
+C:\Users\ysefa\Desktop\SEN4013\SEN4013_TETRIS\src\classes\Renderer.js
+    9:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   16:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   19:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   27:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   36:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   41:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   50:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   57:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   79:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   85:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   97:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   99:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  105:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  118:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  121:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  139:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  142:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  146:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  153:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  162:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  172:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  179:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  183:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  189:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  195:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  196:49  error  Trailing spaces not allowed                    no-trailing-spaces
+  197:38  error  Trailing spaces not allowed                    no-trailing-spaces
+  206:2   error  Newline required at end of file but not found  eol-last
+
+C:\Users\ysefa\Desktop\SEN4013\SEN4013_TETRIS\src\classes\ScoreManager.js
+   19:1  error  Trailing spaces not allowed                    no-trailing-spaces
+   21:1  error  Expected indentation of 4 spaces but found 6   indent
+   22:1  error  Expected indentation of 6 spaces but found 8   indent
+   23:1  error  Expected indentation of 6 spaces but found 8   indent
+   24:1  error  Expected indentation of 4 spaces but found 6   indent
+   25:1  error  Expected indentation of 6 spaces but found 8   indent
+   26:1  error  Expected indentation of 6 spaces but found 8   indent
+   27:1  error  Expected indentation of 4 spaces but found 6   indent
+   28:1  error  Expected indentation of 6 spaces but found 8   indent
+   30:1  error  Trailing spaces not allowed                    no-trailing-spaces
+   36:1  error  Trailing spaces not allowed                    no-trailing-spaces
+   38:1  error  Expected indentation of 4 spaces but found 6   indent
+   39:1  error  Expected indentation of 6 spaces but found 8   indent
+   40:1  error  Expected indentation of 6 spaces but found 8   indent
+   41:1  error  Expected indentation of 4 spaces but found 6   indent
+   42:1  error  Expected indentation of 6 spaces but found 8   indent
+   43:1  error  Expected indentation of 6 spaces but found 8   indent
+   44:1  error  Expected indentation of 4 spaces but found 6   indent
+   45:1  error  Expected indentation of 6 spaces but found 8   indent
+   46:1  error  Expected indentation of 6 spaces but found 8   indent
+   47:1  error  Expected indentation of 4 spaces but found 6   indent
+   48:1  error  Expected indentation of 6 spaces but found 8   indent
+   49:1  error  Expected indentation of 6 spaces but found 8   indent
+   50:1  error  Expected indentation of 4 spaces but found 6   indent
+   51:1  error  Expected indentation of 6 spaces but found 8   indent
+   53:1  error  Trailing spaces not allowed                    no-trailing-spaces
+   56:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  104:2  error  Newline required at end of file but not found  eol-last
+
+C:\Users\ysefa\Desktop\SEN4013\SEN4013_TETRIS\src\classes\SoundManager.js
+    8:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   21:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   32:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   34:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   38:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   40:1   error  Expected indentation of 6 spaces but found 8   indent
+   41:1   error  Expected indentation of 8 spaces but found 10  indent
+   42:1   error  Expected indentation of 8 spaces but found 10  indent
+   43:1   error  Expected indentation of 6 spaces but found 8   indent
+   44:1   error  Expected indentation of 8 spaces but found 10  indent
+   45:1   error  Expected indentation of 8 spaces but found 10  indent
+   46:1   error  Expected indentation of 6 spaces but found 8   indent
+   47:1   error  Expected indentation of 8 spaces but found 10  indent
+   48:1   error  Expected indentation of 8 spaces but found 10  indent
+   49:1   error  Expected indentation of 6 spaces but found 8   indent
+   50:1   error  Expected indentation of 8 spaces but found 10  indent
+   51:1   error  Expected indentation of 8 spaces but found 10  indent
+   53:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   56:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   60:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   69:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   71:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   75:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   79:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   82:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   86:1   error  Trailing spaces not allowed                    no-trailing-spaces
+   96:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  121:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  157:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  179:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  184:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  186:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  192:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  195:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  196:56  error  Trailing spaces not allowed                    no-trailing-spaces
+  197:1   error  Expected indentation of 8 spaces but found 22  indent
+  199:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  203:1   error  Trailing spaces not allowed                    no-trailing-spaces
+  229:2   error  Newline required at end of file but not found  eol-last
+
+C:\Users\ysefa\Desktop\SEN4013\SEN4013_TETRIS\src\classes\Tetromino.js
+  18:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  24:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  28:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  36:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  42:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  76:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  87:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  94:2  error  Newline required at end of file but not found  eol-last
+
+C:\Users\ysefa\Desktop\SEN4013\SEN4013_TETRIS\src\classes\TetrominoFactory.js
+  26:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  29:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  34:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  41:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  49:1  error  Trailing spaces not allowed                    no-trailing-spaces
+  64:2  error  Newline required at end of file but not found  eol-last
+
+C:\Users\ysefa\Desktop\SEN4013\SEN4013_TETRIS\src\constants\gameConstants.js
+  73:37  error  Newline required at end of file but not found  eol-last
+
+C:\Users\ysefa\Desktop\SEN4013\SEN4013_TETRIS\src\main.js
+   15:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   22:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   27:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   28:5   warning  Unexpected console statement                                                 no-console
+   29:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   34:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   35:5   warning  Unexpected console statement                                                 no-console
+   36:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   40:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   47:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   53:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   67:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   75:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   83:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   91:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+   99:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  104:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  113:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  123:5   warning  Unexpected console statement                                                 no-console
+  125:5   warning  Unexpected console statement                                                 no-console
+  140:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  143:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  146:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  150:10  error    'deltaTime' is defined but never used. Allowed unused args must match /^_/u  no-unused-vars
+  162:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  167:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  205:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  207:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  209:1   error    Expected indentation of 4 spaces but found 6                                 indent
+  210:1   error    Expected indentation of 6 spaces but found 8                                 indent
+  211:1   error    Expected indentation of 6 spaces but found 8                                 indent
+  212:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  213:1   error    Expected indentation of 4 spaces but found 6                                 indent
+  214:1   error    Expected indentation of 6 spaces but found 8                                 indent
+  215:1   error    Expected indentation of 6 spaces but found 8                                 indent
+  216:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  217:1   error    Expected indentation of 4 spaces but found 6                                 indent
+  218:1   error    Expected indentation of 6 spaces but found 8                                 indent
+  219:1   error    Expected indentation of 6 spaces but found 8                                 indent
+  220:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  221:1   error    Expected indentation of 4 spaces but found 6                                 indent
+  222:1   error    Expected indentation of 6 spaces but found 8                                 indent
+  223:1   error    Expected indentation of 8 spaces but found 10                                indent
+  224:1   error    Expected indentation of 6 spaces but found 8                                 indent
+  225:1   error    Expected indentation of 6 spaces but found 8                                 indent
+  226:1   error    Expected indentation of 6 spaces but found 8                                 indent
+  234:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  240:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  246:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  267:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  271:1   error    Trailing spaces not allowed                                                  no-trailing-spaces
+  286:4   error    Newline required at end of file but not found                                eol-last
+
+✖ 245 problems (241 errors, 4 warnings)
+  239 errors and 0 warnings potentially fixable with the `--fix` option.
+

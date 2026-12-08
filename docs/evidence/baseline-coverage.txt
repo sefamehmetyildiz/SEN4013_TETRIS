@@ -1,0 +1,24 @@
+PASS tests/Tetromino.test.js
+PASS tests/Board.test.js
+----------------------|---------|----------|---------|---------|-------------------
+File                  | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------------------|---------|----------|---------|---------|-------------------
+All files             |   16.35 |    10.69 |   17.54 |   15.19 |                   
+ classes              |   15.03 |    10.69 |   17.54 |   13.74 |                   
+  Board.js            |   90.47 |       90 |      90 |   88.88 | 73-77             
+  Game.js             |       0 |        0 |       0 |       0 | 8-217             
+  InputHandler.js     |       0 |        0 |       0 |       0 | 3-117             
+  Renderer.js         |       0 |        0 |       0 |       0 | 5-204             
+  ScoreManager.js     |       0 |        0 |       0 |       0 | 5-96              
+  SoundManager.js     |       0 |        0 |       0 |       0 | 3-227             
+  Tetromino.js        |   97.95 |    66.66 |   91.66 |   97.56 | 51                
+  TetrominoFactory.js |       0 |        0 |       0 |       0 | 5-62              
+ constants            |     100 |      100 |     100 |     100 |                   
+  gameConstants.js    |     100 |      100 |     100 |     100 |                   
+----------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 2 passed, 2 total
+Tests:       18 passed, 18 total
+Snapshots:   0 total
+Time:        3.254 s
+Ran all test suites.
